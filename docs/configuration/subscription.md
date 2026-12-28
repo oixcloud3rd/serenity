@@ -74,7 +74,7 @@ Every request uses a temporary age X25519 recipient. Serenity requires a valid H
 
 Requests advertise `X-Flclash-Build: 2026101003`, `X-oixCloud-Client: flclash`, and `X-oixCloud-Capabilities: snell.ech.h3=1`, matching the reference oixfetch client. These headers do not change the HMAC signature input.
 
-The supported protocol set is the runnable intersection of the pinned FlClash Clash.Meta parser and the oixCloud sing-box fork based on `v1.14.3`:
+The supported protocol set is the runnable intersection of the pinned FlClash Clash.Meta parser and the oixCloud sing-box fork based on `v1.14.11`:
 
 - Outbounds: AnyTLS, Direct, HTTP, Hysteria, Hysteria2, Reject (as Block), Snell, SOCKS5, Shadowsocks, SSH, Trojan, TUIC, VLESS, and VMess.
 - Endpoints: WireGuard, OpenVPN (as an OpenVPN client), and Tailscale.
